@@ -41,7 +41,7 @@
       const content = project[lang];
       const num = String(projects.indexOf(project) + 1).padStart(2, '0');
       const tags = project.tags.slice(0, 3).map(tag => `<span class="tag">${esc(tag)}</span>`).join('');
-      const professionalProjectIds = ['simulador-reforma-tributaria', 'hendow-demonstrativos', 'agent-accessibility', 'admin-dashboard', 'ai-productivity', 'product-analytics', 'wms-port', 'allfly-checkout'];
+      const professionalProjectIds = ['simulador-reforma-tributaria', 'hendow-demonstrativos', 'wms-port', 'allfly-checkout'];
       const coverLabel = professionalProjectIds.includes(project.id)
         ? (lang === 'pt' ? 'projeto profissional' : 'professional project')
         : 'original project work';

@@ -1,6 +1,6 @@
 # Caroline Pierozan — Personal portfolio
 
-Pastel-themed static portfolio site; 7 full case study pages imported from the user-supplied Notion HTML export (12 November 2026).
+Pastel-themed static portfolio site; 5 case study pages covering professional projects and an independent design challenge.
 
 ## Structure
 - `index.html`, `styles.css`, `script.js`, `content.js`: homepage
