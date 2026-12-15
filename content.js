@@ -124,6 +124,29 @@ window.PORTFOLIO_TEXT = {
 
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "eventos-reforma-tributaria",
+    "visual": "finance",
+    "cover": "media/eventos/13702.png",
+    "type": [
+      "product"
+    ],
+    "tags": [
+      "Product Design",
+      "B2B SaaS",
+      "Interaction Design"
+    ],
+    "pt": {
+      "title": "Hendow · Eventos da Reforma Tributária",
+      "summary": "Como acompanhar uma nota fiscal, registrar eventos por item e manter o histórico de cada cancelamento.",
+      "subtitle": "Fluxos fiscais e tabelas interativas"
+    },
+    "en": {
+      "title": "Hendow · Tax Reform Events",
+      "summary": "Tracking electronic invoices, recording events by line item and preserving the history of each cancellation.",
+      "subtitle": "Tax workflows and interactive tables"
+    }
+  },
+  {
     "id": "simulador-reforma-tributaria",
     "visual": "finance",
     "cover": "media/reforma-tributaria/cover.webp?v=20261117-cnpj",

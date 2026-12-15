@@ -1,5 +1,21 @@
 [
   {
+    "id": "eventos-reforma-tributaria",
+    "title": "Eventos da Reforma Tributária",
+    "short": "Hendow · Tax Reform Events",
+    "label": "Hendow",
+    "tags": [
+      "Product Design",
+      "B2B SaaS",
+      "Interaction Design"
+    ],
+    "type": [
+      "product"
+    ],
+    "cover": "../media/eventos/13702.png",
+    "image_count": 7
+  },
+  {
     "id": "simulador-reforma-tributaria",
     "title": "Simulador da Reforma Tributária",
     "short": "Hendow · Tax Reform Simulator",
