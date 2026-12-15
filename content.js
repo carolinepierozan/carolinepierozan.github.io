@@ -124,6 +124,29 @@ window.PORTFOLIO_TEXT = {
 
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "ecd-ecf",
+    "visual": "finance",
+    "cover": "media/ecd-ecf/0-22.png",
+    "type": [
+      "product"
+    ],
+    "tags": [
+      "Product Design",
+      "B2B SaaS",
+      "Interaction Design"
+    ],
+    "pt": {
+      "title": "Hendow · ECD e ECF",
+      "summary": "Como orientar a equipe contábil entre cadastros, pendências e apuração de tributos em duas escriturações digitais.",
+      "subtitle": "Escrituração contábil e fiscal"
+    },
+    "en": {
+      "title": "Hendow · ECD and ECF",
+      "summary": "Guiding accountants through setup, outstanding checks and tax calculations across two digital bookkeeping workflows.",
+      "subtitle": "Accounting and tax workflows"
+    }
+  },
+  {
     "id": "eventos-reforma-tributaria",
     "visual": "finance",
     "cover": "media/eventos/13702.png",
